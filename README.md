@@ -59,8 +59,8 @@ Heart disease is the leading cause of death globally, responsible for approximat
 | Support Vector Machine | 85.33% | 82.35% | 89.22% | 85.64% | **0.942** |
 
 ### Why Logistic Regression Was Selected for Deployment
-- Highest recall (90.20%) - in medical diagnostics, catching true positives matters more than overall accuracy
-- Outputs calibrated probabilities directly via sigmoid function (not approximated)
+- Joint-highest recall (tied with KNN): 90.20% - because in medical diagnostics, catching true positives matters more than overall accuracy
+- Outputs probabilities directly via sigmoid function (not approximated)
 - Fully interpretable - each coefficient maps to a feature's contribution
 - Lightweight and fast inference for web deployment
 - Comparable accuracy to more complex models on this dataset
@@ -114,7 +114,7 @@ heart-disease-project/
         └── 06_roc.png
 ```
 
-> The full training notebook (with all 4 models, EDA, and evaluation) was developed in Google Colab and is available upon request.
+> The full training notebook (with all 4 models, EDA, and evaluation) was developed in Google Colab. Link to Colab Notebook: https://colab.research.google.com/drive/1AP5UEUEAUSa_oYnNlR2YGoB7LRtWnNZr .
 
 ---
 
